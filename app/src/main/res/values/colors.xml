@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="vecin_primary">#245C49</color>
+    <color name="vecin_on_primary">#FFFFFF</color>
+    <color name="vecin_secondary">#E3A343</color>
+    <color name="vecin_background">#F7F5EF</color>
+    <color name="vecin_surface">#FFFFFF</color>
+    <color name="vecin_ink">#1C2D26</color>
+    <color name="vecin_muted">#63736B</color>
+    <color name="vecin_border">#DDE5DF</color>
+    <color name="vecin_green_soft">#E6F2E9</color>
+    <color name="vecin_amber_soft">#FFF2DA</color>
+</resources>

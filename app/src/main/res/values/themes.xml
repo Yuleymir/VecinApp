@@ -1,0 +1,14 @@
+<resources>
+    <style name="Base.Theme.VecinApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vecin_primary</item>
+        <item name="colorOnPrimary">@color/vecin_on_primary</item>
+        <item name="colorSecondary">@color/vecin_secondary</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/vecin_background</item>
+        <item name="android:navigationBarColor">@color/vecin_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/vecin_background</item>
+    </style>
+    <style name="Theme.VecinApp" parent="Base.Theme.VecinApp" />
+</resources>

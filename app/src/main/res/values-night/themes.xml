@@ -1,0 +1,7 @@
+<resources>
+    <style name="Base.Theme.VecinApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vecin_primary</item>
+        <item name="colorOnPrimary">@color/vecin_on_primary</item>
+        <item name="colorSecondary">@color/vecin_secondary</item>
+    </style>
+</resources>

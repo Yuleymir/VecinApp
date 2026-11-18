@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">VecinApp</string>
+    <string name="home_title">Lo que se comparte, nos acerca</string>
+    <string name="home_subtitle">Encuentra objetos y servicios cerca de ti.</string>
+    <string name="new_listing">Publicar</string>
+    <string name="new_request">Pedir algo</string>
+    <string name="nearby_section">Disponible en tu barrio</string>
+    <string name="filter_category_label">Categoría</string>
+    <string name="filter_distance_label">Distancia</string>
+    <string name="filter_all">Todas</string>
+    <string name="filter_any_distance">Cualquier distancia</string>
+    <string name="empty_listings">No hay publicaciones con esos filtros. Prueba otra categoría o distancia.</string>
+    <string name="listing_card_meta">%1$s · %2$s · %3$s</string>
+    <string name="distance_value">%1$.1f km</string>
+    <string name="rating_value">★ %1$.1f · %2$d valoraciones</string>
+    <string name="price_amount">S/ %1$.2f</string>
+    <string name="no_cost">Sin costo</string>
+    <string name="available">Disponible</string>
+    <string name="unavailable">No disponible</string>
+    <string name="create_listing_title">Nueva publicación</string>
+    <string name="edit_listing_title">Editar publicación</string>
+    <string name="listing_title_label">Título</string>
+    <string name="listing_title_hint">Ej. Taladro para prestar</string>
+    <string name="listing_description_label">Descripción</string>
+    <string name="listing_description_hint">Describe el objeto o servicio y cómo coordinar</string>
+    <string name="category_label">Categoría</string>
+    <string name="type_label">Tipo de publicación</string>
+    <string name="operation_label">¿Qué ofreces?</string>
+    <string name="price_label">Precio en soles</string>
+    <string name="price_hint">Ej. 25.00</string>
+    <string name="condition_label">Estado o disponibilidad</string>
+    <string name="neighborhood_label">Barrio o urbanización</string>
+    <string name="neighborhood_hint">Ej. Pueblo Libre</string>
+    <string name="contact_name_label">Tu nombre</string>
+    <string name="contact_name_hint">Nombre para coordinar</string>
+    <string name="distance_label">Distancia aproximada</string>
+    <string name="availability_switch">Publicación disponible</string>
+    <string name="save_listing">Guardar publicación</string>
+    <string name="listing_created">Publicación guardada en este dispositivo</string>
+    <string name="listing_updated">Cambios guardados</string>
+    <string name="listing_deleted">Publicación eliminada</string>
+    <string name="error_required">Completa este campo</string>
+    <string name="error_price_number">Ingresa un precio válido</string>
+    <string name="error_title_short">El título debe tener al menos 3 caracteres</string>
+    <string name="error_description_short">La descripción debe tener al menos 10 caracteres</string>
+    <string name="error_sale_price">Una venta requiere un precio mayor que cero</string>
+    <string name="error_no_sale_price">Préstamos e intercambios no pueden tener precio de venta</string>
+    <string name="error_distance">La distancia debe estar entre 0 y 50 km</string>
+    <string name="default_neighbor_name">Vecino/a</string>
+    <string name="detail_category">%1$s · %2$s</string>
+    <string name="detail_condition">Estado: %1$s</string>
+    <string name="detail_neighborhood">%1$s · a %2$.1f km</string>
+    <string name="detail_owner">Publicado por %1$s</string>
+    <string name="request_listing">Solicitar o coordinar</string>
+    <string name="rate_listing">Valorar vecino</string>
+    <string name="rate_listing_title">Elige una valoración</string>
+    <string name="rating_saved">Valoración guardada</string>
+    <string name="error_own_listing">No puedes solicitar tu propia publicación</string>
+    <string name="delete_listing_title">Eliminar publicación</string>
+    <string name="delete_listing_confirmation">Esta publicación se eliminará del dispositivo.</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="request_title">Nueva solicitud</string>
+    <string name="request_title_label">¿Qué necesitas?</string>
+    <string name="request_title_hint">Ej. Busco escalera por una tarde</string>
+    <string name="request_description_label">Detalles</string>
+    <string name="request_description_hint">Cuenta cuándo y para qué lo necesitas</string>
+    <string name="request_category_label">Categoría</string>
+    <string name="request_neighborhood_label">Tu barrio</string>
+    <string name="request_neighborhood_hint">Ej. San Miguel</string>
+    <string name="requester_name_label">Tu nombre</string>
+    <string name="requester_name_hint">Nombre para coordinar</string>
+    <string name="request_urgent">Lo necesito pronto</string>
+    <string name="send_request">Publicar solicitud</string>
+    <string name="request_saved">Solicitud guardada en este dispositivo</string>
+    <string name="request_for_listing">Quiero coordinar: %1$s</string>
+    <string name="request_message_hint">Hola, quisiera coordinar contigo.</string>
+    <string name="chat_title">Chat del barrio</string>
+    <string name="chat_empty">Los mensajes de prueba se guardan en este dispositivo.</string>
+    <string name="chat_message_hint">Escribe un mensaje</string>
+    <string name="send_message">Enviar</string>
+    <string name="chat_message_format">%1$s\n%2$s</string>
+    <string name="menu_new_listing">Publicar artículo o servicio</string>
+    <string name="menu_new_request">Crear solicitud</string>
+    <string name="menu_chat">Chat interno</string>
+    <string name="menu_edit">Editar publicación</string>
+    <string name="menu_delete">Eliminar publicación</string>
+    <string name="menu_open_chat">Abrir chat</string>
+    <string-array name="categories">
+        <item>Hogar</item><item>Herramientas</item><item>Deportes</item><item>Servicios</item><item>Electrónica</item><item>Otros</item>
+    </string-array>
+    <string-array name="categories_filter">
+        <item>Todas</item><item>Hogar</item><item>Herramientas</item><item>Deportes</item><item>Servicios</item><item>Electrónica</item><item>Otros</item>
+    </string-array>
+    <string-array name="listing_types">
+        <item>Artículo</item><item>Servicio</item>
+    </string-array>
+    <string-array name="listing_operations">
+        <item>Venta</item><item>Préstamo</item><item>Intercambio</item>
+    </string-array>
+    <string-array name="listing_conditions">
+        <item>Como nuevo</item><item>Buen estado</item><item>Uso frecuente</item><item>Disponible</item>
+    </string-array>
+    <string-array name="listing_distances">
+        <item>0.5 km</item><item>1.0 km</item><item>2.0 km</item><item>3.0 km</item><item>5.0 km</item><item>10.0 km</item><item>25.0 km</item><item>50.0 km</item>
+    </string-array>
+    <string-array name="distance_options">
+        <item>Cualquier distancia</item><item>1 km</item><item>3 km</item><item>5 km</item><item>10 km</item>
+    </string-array>
+    <string-array name="rating_options">
+        <item>1 estrella</item><item>2 estrellas</item><item>3 estrellas</item><item>4 estrellas</item><item>5 estrellas</item>
+    </string-array>
+</resources>
