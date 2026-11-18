@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_crear_publicacion" android:title="@string/menu_new_listing" app:showAsAction="never" />
+    <item android:id="@+id/menuNewRequest" android:title="@string/menu_new_request" app:showAsAction="never" />
+    <item android:id="@+id/menuChat" android:title="@string/menu_chat" app:showAsAction="never" />
+</menu>
