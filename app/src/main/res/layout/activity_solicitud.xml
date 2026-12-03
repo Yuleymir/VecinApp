@@ -94,7 +94,6 @@
                         app:tint="#1A237E" />
                 </LinearLayout>
 
-                <!-- Tarjeta Contenedora del Formulario -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
