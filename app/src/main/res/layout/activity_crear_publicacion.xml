@@ -1,31 +1,335 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/vecin_background">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
-        <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/vecin_background" android:title="@string/create_listing_title" android:titleTextColor="@color/vecin_primary"/>
-        <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:fillViewport="true" android:layout_weight="1">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingTop="8dp" android:paddingEnd="20dp" android:paddingBottom="28dp">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/listing_title_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <EditText android:id="@+id/etPublicacionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/listing_title_hint" android:inputType="textCapSentences" android:maxLength="60"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/listing_description_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <EditText android:id="@+id/etPublicacionDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:hint="@string/listing_description_hint" android:inputType="textCapSentences|textMultiLine" android:minLines="3"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/category_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <Spinner android:id="@+id/spPublicacionCategory" android:layout_width="match_parent" android:layout_height="48dp"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/type_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <Spinner android:id="@+id/spPublicacionType" android:layout_width="match_parent" android:layout_height="48dp"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/operation_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <Spinner android:id="@+id/spPublicacionOperation" android:layout_width="match_parent" android:layout_height="48dp"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/price_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <EditText android:id="@+id/etPublicacionPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/price_hint" android:inputType="numberDecimal"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/condition_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <Spinner android:id="@+id/spPublicacionCondition" android:layout_width="match_parent" android:layout_height="48dp"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/neighborhood_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <EditText android:id="@+id/etNeighborhood" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/neighborhood_hint" android:inputType="textCapWords"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/contact_name_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <EditText android:id="@+id/etContactName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/contact_name_hint" android:inputType="textCapWords"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/distance_label" android:textColor="@color/vecin_ink" android:textStyle="bold"/>
-                <Spinner android:id="@+id/spPublicacionDistance" android:layout_width="match_parent" android:layout_height="48dp"/>
-                <androidx.appcompat.widget.SwitchCompat android:id="@+id/swPublicacionAvailable" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="@string/availability_switch"/>
-                <com.google.android.material.button.MaterialButton android:id="@+id/btnSavePublicacion" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="18dp" android:text="@string/save_listing" android:textAllCaps="false" app:cornerRadius="16dp"/>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vecin_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/vecin_background"
+            android:title="@string/create_listing_title"
+            android:titleTextColor="#1A237E" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="28dp">
+
+                <!-- Banner Superior Degradado -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/bg_banner_vecinapp"
+                    android:elevation="4dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="#33FFFFFF"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="3dp"
+                            android:text="COMPARTIR EN COMUNIDAD"
+                            android:textColor="#E8EAF6"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Publica un objeto o servicio"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Ofrece en préstamo, intercambio o venta a tus vecinos."
+                            android:textColor="#E0F2F1"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_circle"
+                        android:contentDescription="Publicar VecinApp"
+                        android:padding="12dp"
+                        android:src="@drawable/ic_banner_comunidad"
+                        app:tint="#1A237E" />
+                </LinearLayout>
+
+                <!-- Tarjeta Contenedora del Formulario -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="2dp"
+                    app:strokeColor="#C5CAE9"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/listing_title_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etPublicacionTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="@string/listing_title_hint"
+                            android:inputType="textCapSentences"
+                            android:maxLength="60"
+                            android:paddingHorizontal="14dp"
+                            android:textColor="#1C2833"
+                            android:textSize="14.5sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/listing_description_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etPublicacionDescription"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:gravity="top"
+                            android:hint="@string/listing_description_hint"
+                            android:inputType="textCapSentences|textMultiLine"
+                            android:minLines="3"
+                            android:padding="14dp"
+                            android:textColor="#1C2833"
+                            android:textSize="14.5sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/category_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/spPublicacionCategory"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:paddingHorizontal="10dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/type_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/spPublicacionType"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:paddingHorizontal="10dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/operation_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/spPublicacionOperation"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:paddingHorizontal="10dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/price_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etPublicacionPrice"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="@string/price_hint"
+                            android:inputType="numberDecimal"
+                            android:paddingHorizontal="14dp"
+                            android:textColor="#1C2833"
+                            android:textSize="14.5sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/condition_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/spPublicacionCondition"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:paddingHorizontal="10dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/neighborhood_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etNeighborhood"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="@string/neighborhood_hint"
+                            android:inputType="textCapWords"
+                            android:paddingHorizontal="14dp"
+                            android:textColor="#1C2833"
+                            android:textSize="14.5sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/contact_name_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etContactName"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="@string/contact_name_hint"
+                            android:inputType="textCapWords"
+                            android:paddingHorizontal="14dp"
+                            android:textColor="#1C2833"
+                            android:textSize="14.5sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/distance_label"
+                            android:textColor="#1A237E"
+                            android:textSize="13.5sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/spPublicacionDistance"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_input_field"
+                            android:paddingHorizontal="10dp" />
+
+                        <androidx.appcompat.widget.SwitchCompat
+                            android:id="@+id/swPublicacionAvailable"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:checked="true"
+                            android:text="@string/availability_switch"
+                            android:textColor="#1C2833"
+                            android:textStyle="bold"
+                            app:thumbTint="#1A237E"
+                            app:trackTint="#C5CAE9" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSavePublicacion"
+                            android:layout_width="match_parent"
+                            android:layout_height="52dp"
+                            android:layout_marginTop="16dp"
+                            android:backgroundTint="#1A237E"
+                            android:text="@string/save_listing"
+                            android:textAllCaps="false"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15.5sp"
+                            android:textStyle="bold"
+                            app:cornerRadius="26dp" />
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
             </LinearLayout>
         </ScrollView>
     </LinearLayout>
